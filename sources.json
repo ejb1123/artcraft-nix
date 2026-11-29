@@ -1,86 +1,86 @@
 {
   "cadcraft": {
-    "version": "0.20.1",
-    "tag": "v0.20.1",
+    "version": "0.21.0",
+    "tag": "v0.21.0",
     "bin": {
-      "x86_64-linux": "sha256-V7bxtBtPPFQqgvEDIC7Rp3lEDl/40lwI72ar2hqMsbk=",
-      "aarch64-linux": "sha256-sUnbS99h0TX8tAznNhgox1sY1vP3EOFlyhfzCBnSMhI="
+      "x86_64-linux": "sha256-tjan5+WkF/PzQlFnATuEipgpuWHyE3JgNlSlUjUk3/Q=",
+      "aarch64-linux": "sha256-ML70FXUAQEg4OqoMQQCarcJBPcNK6BbSiCYtX7OlFfc="
     },
     "src": {
-      "hash": "sha256-VwytPvrzszX3a2Kvibu0luUhTXVNzhrEk049/0jnRP4=",
-      "cargoHash": "sha256-LgwdA0K8FhYvJFxXCNjm7y8m6A8qkayyMOgGFoxZS/E="
+      "hash": "sha256-oFhz8D+FfKvoA81yuICfjnWFrDSBV5M+a66Yd46nKZ0=",
+      "cargoHash": "sha256-6DbzfpydH+dEGHaVZqQECLyzS+8D6Ek3mSFbXnJxDAc="
     }
   },
   "deckcraft": {
-    "version": "0.19.1",
-    "tag": "v0.19.1",
+    "version": "0.20.0",
+    "tag": "v0.20.0",
     "bin": {
-      "x86_64-linux": "sha256-7HWqrvEKbcSBP36/D3/Y+YBSDFs9BRuj12IEyeXXb+o=",
-      "aarch64-linux": "sha256-IOuNgoR+GonPwm61uATIQG5m4MZOK/xgEjb0rQRvayE="
+      "x86_64-linux": "sha256-O6J2y5lLWYqiDfw9MqqjmgJd7qxZrquixVwSCwfZIMg=",
+      "aarch64-linux": "sha256-8KZslkkEhNmc3NHCB57jeFUeRRcfEuHlS+s7g4e4/qQ="
     },
     "src": {
-      "hash": "sha256-nJRJK8Q7RkKcGT+aDO8GYXRw3BToa/niaXZ+RyIiLAY=",
-      "cargoHash": "sha256-1UWnrMNzsnaCTGgco3KXjQUE6wdQRIA/yGu0ASirqS8="
+      "hash": "sha256-VnxdvFL2BnUz8tuuaynazPCet/RxPgy+uAv4kXY5AGk=",
+      "cargoHash": "sha256-JpncnX153QBLRVOLgAA0dhv20Xtju5SVFFCi1pxdBRw="
     }
   },
   "designcraft": {
-    "version": "0.21.1",
-    "tag": "v0.21.1",
+    "version": "0.22.0",
+    "tag": "v0.22.0",
     "bin": {
-      "x86_64-linux": "sha256-IR50ufXO5b/DzbRpg9C9sf29CRZL/YB/T/cHBpNdQK4=",
-      "aarch64-linux": "sha256-CszzA9olsOGtKwCk2BLekgekX+wjbBlCHZpATJ0pHdY="
+      "x86_64-linux": "sha256-zvOVbLvU3xCHvIRSAOWeXEeGZqQLGCnUuWWS4Af9m6Y=",
+      "aarch64-linux": "sha256-pWDUGX4VPbzMwu1prESNt/VKL2Faox7wrkpbLOmwOgQ="
     },
     "src": {
-      "hash": "sha256-3uAGBkGuzy0MXbgX22fyTQoJjnBamxfX6dBD9xJ/b2Q=",
-      "cargoHash": "sha256-Ywce1EXWn9xMJSLpjoouWIdVOKR//yHye4GLJc0ZvXU="
+      "hash": "sha256-EilF0bqY7UXsERFDIFlx/HhjjYzsCVZc0PVgJ9+sFGU=",
+      "cargoHash": "sha256-EMMJ8/AJgFas9QwQ3JBzeaj0GDmlLTDhjrDumQ0EX0U="
     }
   },
   "effectcraft": {
-    "version": "0.25.1",
-    "tag": "v0.25.1",
+    "version": "0.26.0",
+    "tag": "v0.26.0",
     "bin": {
-      "x86_64-linux": "sha256-byn/fgNZkJ/h2/b9PP2EMKA2I0m2EsXrLPyP7nueJ2A=",
-      "aarch64-linux": "sha256-pKlsjbdwMKsrLCQYNhrr70TtspeUtcBks7jIEenqpSM="
+      "x86_64-linux": "sha256-0XYDXv1auwqLVeOHUEqpz3HQC0+9Vi0g9o+t9v7HN1c=",
+      "aarch64-linux": "sha256-SpHPKKs5MXPl/uZdt9g7NcoL96wvqdEpQhdgPRKXP84="
     },
     "src": {
-      "hash": "sha256-KgWUNQ5GTgGeQoH6oDbLOq552ZNjiHE1cKo+Cx8s9wg=",
-      "cargoHash": "sha256-CBcFe+ceuQhsU4SNd48096EBbNfqvT86UANGr8kXBhM="
+      "hash": "sha256-Aw+0Doy1xMDJQBpxgJhXE9l7f9rhbyvchFU4bJbwFeg=",
+      "cargoHash": "sha256-WHHS1MWMjwv8CrBilZWC2sNe3vUic0VW5g3Oc0ayEXE="
     }
   },
   "filmcraft": {
-    "version": "0.20.1",
-    "tag": "v0.20.1",
+    "version": "0.21.0",
+    "tag": "v0.21.0",
     "bin": {
-      "x86_64-linux": "sha256-Pk/qPLjUc+aPGJoKh5K6RhYPq1B62rOriSAHP9QfJPo=",
-      "aarch64-linux": "sha256-zc49gyYgx89xUOZgn9mK2XAufUxX+CeqtWLofYFuoT8="
+      "x86_64-linux": "sha256-QCP4yGTuK/m2YxnNW25xnmbF9JuJJyCueL9iJTr4050=",
+      "aarch64-linux": "sha256-TsrJXPaRYrzx1uG0dC/5cXVCVaK06td1TqwiKN8g2n4="
     },
     "src": {
-      "hash": "sha256-efnUlfnS56t760z0hwQHGUtp4x7zzKnW6BJkyWwa1RQ=",
-      "cargoHash": "sha256-aQnPf3S3Mx/TsMNdbms2C2ACc4Zitggvw3PWcLEEZuI="
+      "hash": "sha256-bcvDxOik8E+SOW2+N94RTl+mh/ewDGC3iJRTXiBi39g=",
+      "cargoHash": "sha256-LCZBFSMsuiRbRRuBXGk8cx9AiovlnCZZ08CtvxDzX8A="
     }
   },
   "gridcraft": {
-    "version": "0.19.1",
-    "tag": "v0.19.1",
+    "version": "0.20.0",
+    "tag": "v0.20.0",
     "bin": {
-      "x86_64-linux": "sha256-jZe7otW7AP1p7VUGSFLB/ZFN5A1ezVXKAcjfgbgolG0=",
-      "aarch64-linux": "sha256-wFNzo2bm3e0yATgMuCs6ChN1aaGxItN8Gw7PAcvUa3U="
+      "x86_64-linux": "sha256-yZC7gRaNUDgqxRlLCcuT20zTeiHM1RfBkPVVf1cjMWU=",
+      "aarch64-linux": "sha256-NK/ajRFSIYXRPFTiyp1tfSjVS+XB4YlKuQ/ZKMNrz1M="
     },
     "src": {
-      "hash": "sha256-/dkhjj+BcL/+b/psYpRdO/vEG0zpiAt5fpIqkG7WLMw=",
-      "cargoHash": "sha256-vkNDu60fJy9GOqQSqZItees+XOmta1qB5x5ibm8nBuM="
+      "hash": "sha256-rNTqRih+U5uqQX71btA+6i3mD0lDBv5WS8zBfq7VYXw=",
+      "cargoHash": "sha256-MY7wXgsN56KZfD17jvzUGlhUirce83R1KZp/VmsyOoo="
     }
   },
   "lightcraft": {
-    "version": "0.21.1",
-    "tag": "v0.21.1",
+    "version": "0.22.0",
+    "tag": "v0.22.0",
     "bin": {
-      "x86_64-linux": "sha256-sSPeFpFYCaeeZLpO467p4c3tbvI7c3wG+Bzcfi8obWI=",
-      "aarch64-linux": "sha256-roxVfvcCjL+u/hBcJ8MM75SQ0lwZmAPD8cvgcrw517Y="
+      "x86_64-linux": "sha256-EDsxeAR752jSn4hhYwhgSjR0wwVXW9QvkiEDk58VJGw=",
+      "aarch64-linux": "sha256-Qahx8E8nTrBsIV+RrwHvyTtiRrA89432vVYX1zUlA2g="
     },
     "src": {
-      "hash": "sha256-2iqJCmah1bEVCxQ1VeiPWuhuHcR6U6gj6BYYUu4EcsY=",
-      "cargoHash": "sha256-TU5eFCjfZrpUTn9r/z5EOG5axvVMz5drG8be1GHjTMI="
+      "hash": "sha256-EKbSyyRlafkuAh2SUV91ig26sazj9ymUM5huyELT45c=",
+      "cargoHash": "sha256-0VAJdRwrIEl5gF0jEaNfz9A9wJwMXql2odjP/o5tYLw="
     }
   },
   "pdfcraft": {
@@ -108,15 +108,15 @@
     }
   },
   "soundcraft": {
-    "version": "0.20.1",
-    "tag": "v0.20.1",
+    "version": "0.21.0",
+    "tag": "v0.21.0",
     "bin": {
-      "x86_64-linux": "sha256-yu/PhcTxE4cX1ZLTHOW+B/L8phbsNtY/rGdgze++KKk=",
-      "aarch64-linux": "sha256-k8bG5eN8Dles6nYgH6rMd37Q97j7i4a6qnG7Vc/TPf0="
+      "x86_64-linux": "sha256-hlwAQwX4cE/FVouUoo229s5cKAmgo840oC9iwH/az5g=",
+      "aarch64-linux": "sha256-gpWczIEt63joQdNiBH8YzWcxilSzmEx662ZQjlK2qeU="
     },
     "src": {
-      "hash": "sha256-Qew1WjgKWQ58OPZrhHVZRlKkj7u1EjwP9fgEOjKwfkw=",
-      "cargoHash": "sha256-rZzO2+VoVp/1nE/fHQ8hqsu7sFEVQX1AFMsPUOjRIK8="
+      "hash": "sha256-B37KlWekM/jwxJFb6OWqb+iIIi37ANT//vjyQY5kFBM=",
+      "cargoHash": "sha256-zTDU/FU3BtH/ofgT+N6RBDuGNx+jeZG2GMoiKQ+JkBU="
     }
   },
   "vectorcraft": {
