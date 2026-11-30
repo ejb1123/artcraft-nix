@@ -84,15 +84,15 @@
     }
   },
   "pdfcraft": {
-    "version": "0.22.0",
-    "tag": "v0.22.0",
+    "version": "0.23.0",
+    "tag": "v0.23.0",
     "bin": {
-      "x86_64-linux": "sha256-qJk/nuluh6zOz5CvQib/YKhLnheHrp/Y+kj/4Tlrw14=",
-      "aarch64-linux": "sha256-zhN3JlUBWOIsiHy49xAB47KdF0Gup0kuDw/0kFTi/gM="
+      "x86_64-linux": "sha256-Tt49vJZct8elE5KoOM7wVR8XN7HYpLkY5tG72IN05Lw=",
+      "aarch64-linux": "sha256-6LbEj+nSZR21qjF9cykgZ7TwXuxOImF3PoFOLKWTq+Y="
     },
     "src": {
-      "hash": "sha256-6v1x0XPMBkeZfQviH0S9V1KG3jFNCbAAtFHkugtWZ2g=",
-      "cargoHash": "sha256-1cPcxGa8I25Heg8uzY4r3KwYgyPJEzkONjzDSIhythw="
+      "hash": "sha256-C94VWIgdomQXq5kUxhBwd2l+DFKcMWZeqm2+41RtAVo=",
+      "cargoHash": "sha256-dnMmJ9VHPpo2nGcmTacZwOfsRFfqygum9Zi3B0+J8vY="
     }
   },
   "photocraft": {
