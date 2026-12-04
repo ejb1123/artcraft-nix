@@ -120,27 +120,27 @@
     }
   },
   "vectorcraft": {
-    "version": "0.25.1",
-    "tag": "v0.25.1",
+    "version": "0.25.2",
+    "tag": "v0.25.2",
     "bin": {
-      "x86_64-linux": "sha256-y2SHE4Kak7ogUhEGA9npbx9hBBw54hxVXjwYtg7+LfQ=",
-      "aarch64-linux": "sha256-GPXWUz+hQbwY66abcAWpym41NeFPFEab1CcTF9GBQAA="
+      "x86_64-linux": "sha256-QdYHl5vb4BL4zWAeojdiEjAmpNsO1EcarugtEUYzEDc=",
+      "aarch64-linux": "sha256-Kr2y6WiEs6D/IXFqZSVEuV4rFO9t/4tucmtHWsP7PCo="
     },
     "src": {
-      "hash": "sha256-Vv6DQ9sTsjU/U0a1eGi/utv/A/EWh/NqFJkBaj5Kjy0=",
-      "cargoHash": "sha256-nUSotCsISjmmqETcFMBTMiELymQA4ZR/06iSUKi30Zw="
+      "hash": "sha256-ghy/ws5FbLHHXQVSOygEvDLVjsHgy4co0nhirJjmElE=",
+      "cargoHash": "sha256-BcFnqi6aqCiwZtjcWg84yYv53OpMQiCjquxAdq5Lylc="
     }
   },
   "wordcraft": {
-    "version": "0.19.1",
-    "tag": "v0.19.1",
+    "version": "0.20.0",
+    "tag": "v0.20.0",
     "bin": {
-      "x86_64-linux": "sha256-7I2MwrkgSsA9E4DOyRDe/fLohQ2T6bh9YYTq/vYZaLQ=",
-      "aarch64-linux": "sha256-Y9iy4CDSQQALVls4bNBbuiLQuXxIS18RwJzGMeUXSco="
+      "x86_64-linux": "sha256-9gh+e0rjsezU75/p4y2xB8ojcXzs4aEbe2FA1B6nFq8=",
+      "aarch64-linux": "sha256-T3VRz2OHg9xVHRP3dD7D8FqTAX4DVlR3HxKYK7kymR4="
     },
     "src": {
-      "hash": "sha256-3WNMejMynXJE6fDwZvVeYX43/bhpYUmTSE5t5ugbODI=",
-      "cargoHash": "sha256-L/BZueDHcwEeEzmbqC+Ekk1bWTrLGrKueIin4/OeoY4="
+      "hash": "sha256-4ibpnBqe5iS22pq2vVse+63qwPpadz8KpITrlxllzMA=",
+      "cargoHash": "sha256-Qlo460xe/A4bKE4XIlzEn41NoYp515x9s/I0qRCWUOw="
     }
   }
 }
