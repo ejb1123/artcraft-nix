@@ -72,15 +72,15 @@
     }
   },
   "lightcraft": {
-    "version": "0.22.0",
-    "tag": "v0.22.0",
+    "version": "0.23.0",
+    "tag": "v0.23.0",
     "bin": {
-      "x86_64-linux": "sha256-EDsxeAR752jSn4hhYwhgSjR0wwVXW9QvkiEDk58VJGw=",
-      "aarch64-linux": "sha256-Qahx8E8nTrBsIV+RrwHvyTtiRrA89432vVYX1zUlA2g="
+      "x86_64-linux": "sha256-Io4UjZj478Of92K1Jm1ErqZaMCd4AY+HG2F8XOAX8Ws=",
+      "aarch64-linux": "sha256-FqXwA/MgePHWJql5aJ3fA0bAnqL07jdyKNrFfR9vZdU="
     },
     "src": {
-      "hash": "sha256-EKbSyyRlafkuAh2SUV91ig26sazj9ymUM5huyELT45c=",
-      "cargoHash": "sha256-0VAJdRwrIEl5gF0jEaNfz9A9wJwMXql2odjP/o5tYLw="
+      "hash": "sha256-t3JjVrEufqZF9JA65rF0I6CELhwwYL6SP7ARTQBAoA8=",
+      "cargoHash": "sha256-nDKNJpIQdz40G7mQfOI882uRqiIMxG88hhoAhAiZ9Jk="
     }
   },
   "pdfcraft": {
