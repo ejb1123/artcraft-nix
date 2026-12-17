@@ -1,14 +1,14 @@
 {
   "cadcraft": {
-    "version": "0.21.0",
-    "tag": "v0.21.0",
+    "version": "0.22.1",
+    "tag": "v0.22.1",
     "bin": {
-      "x86_64-linux": "sha256-tjan5+WkF/PzQlFnATuEipgpuWHyE3JgNlSlUjUk3/Q=",
-      "aarch64-linux": "sha256-ML70FXUAQEg4OqoMQQCarcJBPcNK6BbSiCYtX7OlFfc="
+      "x86_64-linux": "sha256-WRofgEHDFCyr0lhJ4ncYI7qUkLb2pIWxjrhZXlw2zSs=",
+      "aarch64-linux": "sha256-x21aXgFRpL7aH8hGTVTekmkopSQeuCSi89BhzhFAuvk="
     },
     "src": {
-      "hash": "sha256-oFhz8D+FfKvoA81yuICfjnWFrDSBV5M+a66Yd46nKZ0=",
-      "cargoHash": "sha256-6DbzfpydH+dEGHaVZqQECLyzS+8D6Ek3mSFbXnJxDAc="
+      "hash": "sha256-as+iHeRFatRhauENua1B1KdbAM5zuHl7VZCTyVTuvTc=",
+      "cargoHash": "sha256-xhPRfnTotIh/qBxocF7esI5D7Rcv+9EhzJnYS7Iyyeo="
     }
   },
   "deckcraft": {
