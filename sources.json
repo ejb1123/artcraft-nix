@@ -24,15 +24,15 @@
     }
   },
   "designcraft": {
-    "version": "0.22.0",
-    "tag": "v0.22.0",
+    "version": "0.23.0",
+    "tag": "v0.23.0",
     "bin": {
-      "x86_64-linux": "sha256-zvOVbLvU3xCHvIRSAOWeXEeGZqQLGCnUuWWS4Af9m6Y=",
-      "aarch64-linux": "sha256-pWDUGX4VPbzMwu1prESNt/VKL2Faox7wrkpbLOmwOgQ="
+      "x86_64-linux": "sha256-Vx+6rEd8q6+PTWWpoD4A0U/TVdusy9VBB8nFbe1PXBQ=",
+      "aarch64-linux": "sha256-Odemvbj5g1uO2p6MH6JxZ8RiLvyBBCZa2fO/nUH9xtU="
     },
     "src": {
-      "hash": "sha256-EilF0bqY7UXsERFDIFlx/HhjjYzsCVZc0PVgJ9+sFGU=",
-      "cargoHash": "sha256-EMMJ8/AJgFas9QwQ3JBzeaj0GDmlLTDhjrDumQ0EX0U="
+      "hash": "sha256-O/mgAjRk1B8h0pEmtZbdjTCB1/I+Yw5yNvXFmOonRqU=",
+      "cargoHash": "sha256-UompRqCu1rCHBZiIoRdQu5/1jXuUwTcWb+Dil/SKoFk="
     }
   },
   "effectcraft": {
