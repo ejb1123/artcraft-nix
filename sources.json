@@ -36,15 +36,15 @@
     }
   },
   "effectcraft": {
-    "version": "0.26.0",
-    "tag": "v0.26.0",
+    "version": "0.27.0",
+    "tag": "v0.27.0",
     "bin": {
-      "x86_64-linux": "sha256-0XYDXv1auwqLVeOHUEqpz3HQC0+9Vi0g9o+t9v7HN1c=",
-      "aarch64-linux": "sha256-SpHPKKs5MXPl/uZdt9g7NcoL96wvqdEpQhdgPRKXP84="
+      "x86_64-linux": "sha256-3JN0pwzBUaSgDO6i2/oOkBgcb6iddNERiQeUpiwMsoU=",
+      "aarch64-linux": "sha256-aNkeIIIGgCINjUqQ29H31U++Oitzh+RXtKp7IrrsQtQ="
     },
     "src": {
-      "hash": "sha256-Aw+0Doy1xMDJQBpxgJhXE9l7f9rhbyvchFU4bJbwFeg=",
-      "cargoHash": "sha256-WHHS1MWMjwv8CrBilZWC2sNe3vUic0VW5g3Oc0ayEXE="
+      "hash": "sha256-Yo+cOzur0Oj3c4HR2Q0/AeRUqLTNGw5dDLSietAk0EY=",
+      "cargoHash": "sha256-j0s799IJN878mwP9B2gvq38UHde09Ld4BEfgyIicEd4="
     }
   },
   "filmcraft": {
@@ -120,15 +120,15 @@
     }
   },
   "vectorcraft": {
-    "version": "0.26.0",
-    "tag": "v0.26.0",
+    "version": "0.27.0",
+    "tag": "v0.27.0",
     "bin": {
-      "x86_64-linux": "sha256-Rq8QVCnb95nhFQEj7RnkDFRuz+Knept5Cim3Q4zkhpE=",
-      "aarch64-linux": "sha256-H+DOIm/wYKaUdil1JGB3p+j3qjHdhCQaj9ga3MYEF7w="
+      "x86_64-linux": "sha256-HRvqo2+3AcUDorSXO9nZpALzVXeba2iON1WoSDouGPc=",
+      "aarch64-linux": "sha256-GkoxlbjMjpoUGtOYdFzNQybLko1aP7ZCAOs979fhDvg="
     },
     "src": {
-      "hash": "sha256-IFnCSNsxcxz5Vr6PGKniwtIi+YJtS6Pk1AqQaR+mbac=",
-      "cargoHash": "sha256-DqgO8SpVXmxh9hhxFEexwHTt2ZBtYxU0NuNScsyM6E0="
+      "hash": "sha256-YxxvmPqJYS9FPCbO5RNWFPrQDDDiRz6TaN0qSu77pVM=",
+      "cargoHash": "sha256-KL7w9BYJfhm0H4KCSy6hybjv+yXu+Gf10Uesps6/6S8="
     }
   },
   "wordcraft": {
