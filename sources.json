@@ -132,15 +132,15 @@
     }
   },
   "wordcraft": {
-    "version": "0.21.0",
-    "tag": "v0.21.0",
+    "version": "0.22.0",
+    "tag": "v0.22.0",
     "bin": {
-      "x86_64-linux": "sha256-wlKKkqGO7Te9GUOTI8+G+2fQUIi1ye+SWlEFwum13ec=",
-      "aarch64-linux": "sha256-zMX+ewtwXBPderE28WpiaJ9Yp6u9hfP5jalzVIizsL4="
+      "x86_64-linux": "sha256-ROYZwQk5rzjclLEKUJLz1CeJmx2vrWEZpbgq6oANYpM=",
+      "aarch64-linux": "sha256-3UiJubL+7qZRUxnTjBpRNwMKX6dY5c18n+0AP+1zU9o="
     },
     "src": {
-      "hash": "sha256-Qos4vrmK4DX8ZWrdjS/Y64/DbUxWjj3WgOE62qlUkg8=",
-      "cargoHash": "sha256-a58tG5ymz3kNeEwjGXchuc43pWskIN+MD/ToOCoy9Rw="
+      "hash": "sha256-HDwSACnbaGn5u6m+X6RrKP3XDKxQILS/DZaKz+P7qNY=",
+      "cargoHash": "sha256-dvm8vSzK6OOTZnbhQKbJ/k3VybYAo/L91xcxPJgd8iQ="
     }
   }
 }
