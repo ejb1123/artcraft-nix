@@ -12,15 +12,15 @@
     }
   },
   "deckcraft": {
-    "version": "0.20.0",
-    "tag": "v0.20.0",
+    "version": "0.21.0",
+    "tag": "v0.21.0",
     "bin": {
-      "x86_64-linux": "sha256-O6J2y5lLWYqiDfw9MqqjmgJd7qxZrquixVwSCwfZIMg=",
-      "aarch64-linux": "sha256-8KZslkkEhNmc3NHCB57jeFUeRRcfEuHlS+s7g4e4/qQ="
+      "x86_64-linux": "sha256-0qFoeJLWFKoi5ye5uQ1FnOVj/CcJx6P0dGLPcOFkpl4=",
+      "aarch64-linux": "sha256-PdI/nkShqi5Fl22BrX47LvPOGv9vemmE7hAdKt9mirU="
     },
     "src": {
-      "hash": "sha256-VnxdvFL2BnUz8tuuaynazPCet/RxPgy+uAv4kXY5AGk=",
-      "cargoHash": "sha256-JpncnX153QBLRVOLgAA0dhv20Xtju5SVFFCi1pxdBRw="
+      "hash": "sha256-rx1P4ImOBq0VhUF0Iv3TJWSLjE/VZyrfCeqeIxTsOoY=",
+      "cargoHash": "sha256-/y5Pwj9ZdlA2XCwJE8ScIpLpPZ7fdXyuXtUqu0y0DRg="
     }
   },
   "designcraft": {
