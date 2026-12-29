@@ -96,15 +96,15 @@
     }
   },
   "photocraft": {
-    "version": "0.24.6",
-    "tag": "v0.24.6",
+    "version": "0.25.0",
+    "tag": "v0.25.0",
     "bin": {
-      "x86_64-linux": "sha256-tP4llN8UgaPCQ0js+qsmEehZT3Vzc7cJdfWAJjWieFk=",
-      "aarch64-linux": "sha256-MpCZze4gqLt5ONgOgM8dGcC3C+G6NZ1lOq61mLrUTn8="
+      "x86_64-linux": "sha256-P6L9K9YbntdwOyp/q/f+N009vyMYOI/PMGBdB2OSA4w=",
+      "aarch64-linux": "sha256-B1O+ZevNjf8J3gHORJgjKxcjDoiSX3CUvNFunx+w154="
     },
     "src": {
-      "hash": "sha256-x9Y8LQIQuoEZyIYXjTjbaD26ZWOEqJMDS4jhPA1+wto=",
-      "cargoHash": "sha256-fsbGGMrBPgFK6iyuF+yccnrzfPFdP7ETSbJn/Ot0BZI="
+      "hash": "sha256-HL5nUGanOZSMCJWLvX0vio0rgvwS48ljYu1NSkTD/Xg=",
+      "cargoHash": "sha256-Egjz7yC5KFdGTgNi8PJIfumEj8ygoa8U/sG6Y1k27gQ="
     }
   },
   "soundcraft": {
